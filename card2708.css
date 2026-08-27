@@ -1,0 +1,93 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f5f7fa;
+    margin: 0;
+    padding: 40px;
+    text-align: center;
+
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+h1 {
+  color: #333;
+  margin: 40px auto;   
+  background-color: #d0d0d0;
+  border-radius: 18px;
+  width: 400px;
+  padding: 10px;
+  text-align: center; 
+}
+
+hr {
+    width: 100%;
+    border: none;
+    border-top: 1px solid #ccc;
+    margin: 20px 0;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  width: 250px;
+  padding: 20px;
+}
+
+.card:hover{
+    transform: scale(1.1);
+}
+
+.h1:hover {
+    transform: scale(1.1);
+}
+
+.card img {
+    max-height: 200px;
+    min-width: 100px;
+}
+
+.container-header {
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    gap: 30px;               
+    width: 100%;
+}
+
+.card-coach1 {
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    width: 250px;
+    padding: 20px;
+}
+
+.card-coach2 {
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    width: 250px;
+    padding: 20px;
+    justify-content: flex-end;
+}
+
+.card-coach1 img {
+    max-height: 200px;
+    min-width: 100px;
+}
+
+.card-coach2 img {
+    max-height: 200px;
+    min-width: 100px;
+}
+
+.card-coach1:hover{
+    transform: scale(1.1);
+}
+
+.card-coach2:hover{
+    transform: scale(1.1);
+}
